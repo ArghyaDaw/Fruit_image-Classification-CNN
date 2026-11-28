@@ -200,7 +200,7 @@ Fruit-Classification-CNN/
 B.Tech, Computer Science Engineering, University of Kalyani
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/(https://www.linkedin.com/in/arghya-daw-a88249312/))
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/[your-github-username](https://github.com/ArghyaDaw)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github)](https://github.com/(https://github.com/ArghyaDaw)
 
 ---
 
